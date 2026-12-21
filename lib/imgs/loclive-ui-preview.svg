@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-labelledby="title description">
+  <title id="title">LocLive Linux terminal UI preview</title>
+  <desc id="description">A terminal dashboard with anonymous page-load totals and recent UTC events.</desc>
+  <rect width="1000" height="700" fill="#080d14"/>
+  <rect x="34" y="28" width="932" height="644" rx="18" fill="#0e1722" stroke="#1b3444" stroke-width="2"/>
+  <path d="M34 46a18 18 0 0 1 18-18h896a18 18 0 0 1 18 18v48H34z" fill="#142231"/>
+  <circle cx="66" cy="61" r="7" fill="#ff6b6b"/>
+  <circle cx="91" cy="61" r="7" fill="#ffd166"/>
+  <circle cx="116" cy="61" r="7" fill="#72f1cf"/>
+  <text x="500" y="67" text-anchor="middle" fill="#9cb1c1" font-family="monospace" font-size="16">LOCLIVE - AUTHORIZED LAB</text>
+
+  <rect x="66" y="124" width="868" height="130" rx="12" fill="#101c30" stroke="#126e70" stroke-width="2"/>
+  <rect x="88" y="148" width="80" height="80" rx="20" fill="#126e70"/>
+  <path d="M103 189h15l8-16 13 32 10-21 7 5h4" fill="none" stroke="#e9fffb" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <circle cx="151" cy="165" r="4" fill="#72f1cf"/>
+  <text x="194" y="177" fill="#72f1cf" font-family="monospace" font-size="15" letter-spacing="3">ANONYMOUS PAGE ACTIVITY</text>
+  <text x="194" y="215" fill="#f3f8fb" font-family="monospace" font-size="32" font-weight="700">LOCLIVE</text>
+  <text x="900" y="176" text-anchor="end" fill="#72f1cf" font-family="monospace" font-size="15">● LIVE</text>
+  <text x="900" y="215" text-anchor="end" fill="#9cb1c1" font-family="monospace" font-size="14">refresh: 2 sec</text>
+
+  <text x="70" y="300" fill="#72f1cf" font-family="monospace" font-size="16" font-weight="700">OVERVIEW</text>
+  <rect x="66" y="318" width="868" height="116" rx="10" fill="#0b131d" stroke="#263846"/>
+  <text x="92" y="355" fill="#9cb1c1" font-family="monospace" font-size="15">TOTAL PAGE LOADS</text>
+  <text x="318" y="355" fill="#f3f8fb" font-family="monospace" font-size="18" font-weight="700">128</text>
+  <text x="92" y="395" fill="#9cb1c1" font-family="monospace" font-size="15">RECENT EVENTS</text>
+  <text x="318" y="395" fill="#f3f8fb" font-family="monospace" font-size="16">3 / 10</text>
+  <text x="510" y="355" fill="#9cb1c1" font-family="monospace" font-size="15">UPDATED</text>
+  <text x="630" y="355" fill="#f3f8fb" font-family="monospace" font-size="16">18:43:38 UTC</text>
+
+  <text x="70" y="479" fill="#72f1cf" font-family="monospace" font-size="16" font-weight="700">RECENT ACTIVITY (UTC)</text>
+  <rect x="66" y="498" width="868" height="112" rx="10" fill="#0b131d" stroke="#263846"/>
+  <text x="92" y="532" fill="#72f1cf" font-family="monospace" font-size="15">12:59:58</text>
+  <text x="226" y="532" fill="#dce7ed" font-family="monospace" font-size="15">PAGE LOAD</text>
+  <text x="92" y="563" fill="#72f1cf" font-family="monospace" font-size="15">12:58:31</text>
+  <text x="226" y="563" fill="#dce7ed" font-family="monospace" font-size="15">PAGE LOAD</text>
+  <text x="92" y="594" fill="#72f1cf" font-family="monospace" font-size="15">12:55:04</text>
+  <text x="226" y="594" fill="#dce7ed" font-family="monospace" font-size="15">PAGE LOAD</text>
+
+  <path d="M66 635h868" stroke="#263846"/>
+  <text x="70" y="655" fill="#9cb1c1" font-family="monospace" font-size="13">PRIVACY: anonymous timestamps only - no identities or locations collected</text>
+  <text x="934" y="655" text-anchor="end" fill="#72f1cf" font-family="monospace" font-size="13">Ctrl+C to exit</text>
+</svg>

